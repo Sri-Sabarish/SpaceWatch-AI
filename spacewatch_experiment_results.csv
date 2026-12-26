@@ -1,0 +1,7 @@
+Channel,Type,Detector,Evaluation,Precision,Recall,F1
+F-5,Point,Statistical threshold,Retrospective,1.0,0.5364,0.6983
+D-16,Contextual,LSTM,Exploratory,,,
+P-11,Point,Raw telemetry threshold,Retrospective,0.5348,0.4386,0.4819
+A-9,Contextual,Rolling mean,Chronological holdout,0.9812,1.0,0.9905
+E-11,Contextual,Pulse-width,Causal,1.0,0.7559,0.861
+E-10,Contextual,Pulse-width,Causal,1.0,0.6925,0.8183

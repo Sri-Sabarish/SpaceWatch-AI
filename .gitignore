@@ -1,0 +1,30 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit settings
+.streamlit/secrets.toml
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset and generated result files
+*.npy
+*.npz
+*.zip
+
+spacewatch_unified_predictions.csv
+spacewatch_unified_summary.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
